@@ -70,7 +70,7 @@ kişilik işletmeler için indirimli koşullar mümkündür.
 
 - **GitHub:** [github.com/FlyerFukas](https://github.com/FlyerFukas): depoda
   issue açabilirsiniz (gizli konular için doğrudan mesaj tercih edin)
-- **E-posta:** https://www.linkedin.com/in/furkanakduman/
+- **LinkedIn:** [linkedin.com/in/furkanakduman](https://www.linkedin.com/in/furkanakduman/): gizli tutulması gereken konular için doğrudan mesaj
 
 Yazarken şunları belirtirseniz süreç hızlanır:
 

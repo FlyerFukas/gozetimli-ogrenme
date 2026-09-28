@@ -168,8 +168,8 @@ git config user.name "FlyerFukas"
 git config user.email "250136320+FlyerFukas@users.noreply.github.com"
 ```
 
-`https://www.linkedin.com/in/furkanakduman/` ile commit atmayın. GitHub hesabı üniversite
-adresine bağlı ve Vercel Hobby planı yabancı commit yazarlı dağıtımı
+Kişisel e-posta adresiyle commit atmayın: GitHub hesabı başka bir adrese
+bağlı ve Vercel Hobby planı yabancı commit yazarlı dağıtımı
 `Deployment Blocked` ile reddediyor.
 
 **Not:** hesap eskiden `mrFurkan33333` adındaydı, sonra `FlyerFukas` oldu.
