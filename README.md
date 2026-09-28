@@ -1,6 +1,22 @@
 # gozetimli-ogrenme
 
-**Gözetimli öğrenme için Türkçe referans: metrikler, çapraz doğrulama ve ağaç/boosting ölçütleri, sıfırdan yazılmış, scikit-learn'e karşı doğrulanmış, 562 testle korunan.**
+**Bir modelin raporladığı başarının gerçek olup olmadığını ölçmek için Türkçe referans kütüphanesi: metrikler, çapraz doğrulama ve ağaç/boosting ölçütleri. Sıfırdan yazıldı, scikit-learn'e karşı doğrulandı, 562 testle korunuyor.**
+
+![Sızıntılı ve doğru çapraz doğrulama karşılaştırması](docs/sizinti-sahte-basari.png)
+
+**Sonuç:** tamamen rastgele veride, özellik seçimi çapraz doğrulamanın dışında
+yapılınca model %73 doğruluk raporluyor; doğru kurulumda %53, yani yazı-tura.
+Aynı kişinin ölçümleri hem eğitime hem teste düşünce %100, kişi bazlı bölmede %54.
+
+```bash
+python ornekler/03-sizinti-karsilastirmasi.py   # üç sızıntı senaryosunda sahte kazancı ölçer
+pytest -q                                       # 562 passed
+```
+
+> Source-available: free for noncommercial use (PolyForm Noncommercial 1.0.0);
+> commercial use requires a licence, see [COMMERCIAL.md](COMMERCIAL.md).
+
+---
 
 Bu depo bir "ders notu özeti" değil. Üç şey yapar:
 
@@ -11,11 +27,6 @@ Bu depo bir "ders notu özeti" değil. Üç şey yapar:
    teknik tanım değil, iş kararı olarak.
 3. **Kaynak materyaldeki hesap hatalarını bulur ve belgeler:** her el hesabı
    kodla yeniden üretildi; tutmayan beş tanesi doğru değerleriyle yazıldı.
-
-```bash
-pytest -q
-# 562 passed in 5.93s
-```
 
 ---
 

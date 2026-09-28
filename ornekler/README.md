@@ -1,12 +1,13 @@
 # Örnekler
 
-Üçü de bağımsız çalışır ve konsola yazar; dosya üretmez.
+Hepsi bağımsız çalışır. İlk üçü yalnızca konsola yazar; 04 README görselini `docs/` altına üretir.
 
 ```bash
 pip install -e ".[ornek]"
 python ornekler/01-siniflandirma-boru-hatti.py
 python ornekler/02-ders-hesaplari.py
 python ornekler/03-sizinti-karsilastirmasi.py
+python ornekler/04-readme-gorseli.py
 ```
 
 | Betik | Ne gösteriyor |
@@ -14,6 +15,7 @@ python ornekler/03-sizinti-karsilastirmasi.py
 | **01-siniflandirma-boru-hatti.py** | Dengesiz veride uçtan uca doğru kurulum: üçlü ayrım, Pipeline, tabakalı CV, doğrulama setinde eşik seçimi, test setinin tek kullanımı |
 | **02-ders-hesaplari.py** | Ders notlarındaki her el hesabını yeniden üretir; tutmayanları işaretler |
 | **03-sizinti-karsilastirmasi.py** | Üç sızıntı türünün skorlara etkisini ölçer (yanlış vs doğru kurulum) |
+| **04-readme-gorseli.py** | 03'ün ilk iki deneyini çalıştırıp `docs/sizinti-sahte-basari.png` görselini üretir; rakamlar deneyden gelir |
 
 ---
 
