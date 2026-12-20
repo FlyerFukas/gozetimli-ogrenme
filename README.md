@@ -1,11 +1,11 @@
 # gozetimli-ogrenme
 
-**Bir modelin raporladığı başarının gerçek olup olmadığını ölçmek için Türkçe referans kütüphanesi: metrikler, çapraz doğrulama ve ağaç/boosting ölçütleri. Sıfırdan yazıldı, scikit-learn'e karşı doğrulandı, 562 testle korunuyor.**
+**Makine öğrenmesi modelinin raporladığı başarı gerçek mi? Bunu ölçmek için yazdığım Türkçe Python kütüphanesi: metrikler, çapraz doğrulama ve veri sızıntısı deneyleri. Sonuçları scikit-learn ile karşılaştırılıyor, 562 testi var.** · [English](README.en.md)
 
 ![Sızıntılı ve doğru çapraz doğrulama karşılaştırması](docs/sizinti-sahte-basari.png)
 
 **Sonuç:** tamamen rastgele veride, özellik seçimi çapraz doğrulamanın dışında
-yapılınca model %73 doğruluk raporluyor; doğru kurulumda %53, yani yazı-tura.
+yapılınca model %73 doğruluk raporluyor; doğru kurulumda %53'e iniyor, yani yazı-tura.
 Aynı kişinin ölçümleri hem eğitime hem teste düşünce %100, kişi bazlı bölmede %54.
 
 ```bash
@@ -18,13 +18,13 @@ pytest -q                                       # 562 passed
 
 ---
 
-Bu depo bir "ders notu özeti" değil. Üç şey yapar:
+Depoda üç şey bulacaksın:
 
 1. **Değerlendirme araçlarını çalıştırılabilir kod olarak verir:** 18 sınıflandırma
    metriği, 13 regresyon metriği, 7 çapraz doğrulama stratejisi, ağaç bölme ve
    boosting hesapları. Hepsi saf NumPy, hepsi Türkçe adlandırılmış.
-2. **Hangi metriğin ne zaman kullanılacağını karar tablolarıyla anlatır**:
-   teknik tanım değil, iş kararı olarak.
+2. **Hangi metriğin ne zaman kullanılacağını karar tablolarıyla anlatır:**
+   yanlış alarm mı pahalı, kaçırılan vaka mı, ona göre seçersin.
 3. **Kaynak materyaldeki hesap hatalarını bulur ve belgeler:** her el hesabı
    kodla yeniden üretildi; tutmayan beş tanesi doğru değerleriyle yazıldı.
 
@@ -65,7 +65,7 @@ print(sonuc.ozet())
 # Sınıf başına rapor
 print(siniflandirma_raporu(y_test, tahminler, metin=True))
 
-# Karar eşiğini veriye göre seç: 0.5 kutsal bir sayı değil
+# Karar eşiğini veriye göre seç: 0.5 her zaman doğru eşik olmaz
 esik, skor, _, _ = esik_tara(y_dogrulama, olasiliklar,
                              metrik="kesinlik", en_az_duyarlilik=0.90)
 ```
@@ -106,7 +106,7 @@ esik, skor, _, _ = esik_tara(y_dogrulama, olasiliklar,
 
 ---
 
-## Testler: sayıların gerçekten doğru olduğunun kanıtı
+## Testler
 
 562 test, dört ayrı doğrulama katmanı:
 
@@ -134,7 +134,7 @@ Testlerin ölçtüğü gerçek sayılar:
 | Satır bazlı CV (20 denek, 10'ar ölçüm) | 1.0000 | 0.5400 | **+46 puan** |
 | Zaman serisinde K-Fold (R²) | -0.04 | -22.45 | gerçeği gizliyor |
 
-İlk satır özellikle çarpıcı: **tamamen rastgele etiketli veride %73 doğruluk.**
+İlk satırdaki etiketler tamamen rastgele. Yanlış kurulum orada bile %73 doğruluk gösteriyor.
 
 ---
 
@@ -150,8 +150,8 @@ Kaynak notlardaki tüm el hesapları doğrulandı. Beşi tutmadı:
 | 4 | XGBoost S_kök = 0 gerekçesi | "tek grup var" | **Σ artık = 0** |
 | 5 | XGBoost Gain formülü | ½ ve γ eksik | makale biçimi de sunuldu |
 
-Ayrıca 1-4 numaralı PDF'ler klasörde yoktu; regresyon metrikleri o yüzden
-standart literatürden alındı ve ayrıca işaretlendi.
+Ders notlarının ilk dört PDF'i elimde yoktu. Regresyon metriklerini o yüzden
+standart literatürden aldım ve belgede işaretledim.
 
 Her bulgu bir testle korunuyor:
 [KAYNAK-NOTLARI.md](dokuman/KAYNAK-NOTLARI.md) · `pytest -m ders -v`
@@ -165,8 +165,8 @@ kullanılıyor. `duyarlilik(y, t)` ile `recall_score(y, t)` aynı şeyi yapar am
 biri okunurken çeviri yapılmıyor. Her fonksiyonun docstring'inde İngilizce
 karşılığı da yazılı.
 
-**Neden sıfırdan yazıldı?** scikit-learn zaten var ve daha hızlı. Buradaki
-implementasyonların amacı onu değiştirmek değil, **içini görünür kılmak**:
+**Neden sıfırdan yazıldı?** scikit-learn zaten var ve daha hızlı, gerçek projede
+onu kullan. Buradaki kod hesabın içini göstermek için yazıldı:
 precision'ın hangi payda ile hesaplandığı, makro ortalamanın nasıl alındığı,
 tabakalı bölmenin oranları nasıl koruduğu kodda okunabilir. Sayısal
 doğrulukları scikit-learn'e karşı sürekli test ediliyor.

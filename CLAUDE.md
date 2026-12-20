@@ -157,21 +157,3 @@ dokuman/                         Türkçe referans belgeleri
 ornekler/                        Çalıştırılabilir uçtan uca örnekler
 ```
 
----
-
-## Git
-
-Bu depo **FlyerFukas** hesabında. Depo-yerel kimlik ayarı zorunlu:
-
-```bash
-git config user.name "FlyerFukas"
-git config user.email "250136320+FlyerFukas@users.noreply.github.com"
-```
-
-Kişisel e-posta adresiyle commit atmayın: GitHub hesabı başka bir adrese
-bağlı ve Vercel Hobby planı yabancı commit yazarlı dağıtımı
-`Deployment Blocked` ile reddediyor.
-
-**Not:** hesap eskiden `mrFurkan33333` adındaydı, sonra `FlyerFukas` oldu.
-Kullanıcı ID'si (250136320) değişmedi, bu yüzden eski noreply adresiyle atılmış
-commit'ler de hesaba bağlı kalır. Yeni commit'lerde yukarıdaki adresi kullanın.
