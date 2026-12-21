@@ -1,4 +1,4 @@
-# gozetimli-ogrenme
+# Gözetimli Öğrenme
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Rastgele etiketlerde sızıntılı test yüzde 73, doğru test yüzde 53 başarı gösteriyor" width="100%">
@@ -37,8 +37,8 @@ Depoda üç şey bulacaksın:
 ## Kurulum
 
 ```bash
-git clone https://github.com/FlyerFukas/gozetimli-ogrenme.git
-cd gozetimli-ogrenme
+git clone https://github.com/FlyerFukas/supervised-learning.git
+cd supervised-learning
 python -m venv .venv
 .venv\Scripts\activate          # Windows
 pip install -e ".[test]"

@@ -12,7 +12,7 @@ Başka bir projede referans olarak kullanmanın iki yolu var:
 
 ```bash
 # 1) Doğrudan kurulum (önerilen)
-pip install "gozetimli-ogrenme @ git+https://github.com/FlyerFukas/gozetimli-ogrenme.git"
+pip install "git+https://github.com/FlyerFukas/supervised-learning.git"
 
 # 2) Yerel geliştirme kopyası
 pip install -e <yerel-klon-yolu>/gozetimli-ogrenme

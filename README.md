@@ -1,4 +1,4 @@
-# gozetimli-ogrenme
+# Supervised Learning
 
 <p align="center">
   <img src=".github/kapak.gif" alt="On random labels a leaky test reports 73 percent accuracy, a fair test 53 percent" width="100%">
@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-0b2545" alt="license: PolyForm Noncommercial"></a>
-  <a href="https://github.com/FlyerFukas/gozetimli-ogrenme/actions/workflows/testler.yml"><img src="https://github.com/FlyerFukas/gozetimli-ogrenme/actions/workflows/testler.yml/badge.svg" alt="tests"></a>
+  <a href="https://github.com/FlyerFukas/supervised-learning/actions/workflows/testler.yml"><img src="https://github.com/FlyerFukas/supervised-learning/actions/workflows/testler.yml/badge.svg" alt="tests"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/needs-NumPy%20only-013243" alt="needs: NumPy only"></a>
 </p>
 
@@ -21,8 +21,8 @@ On purely random data, selecting features outside the cross-validation loop make
 ## Quick start
 
 ```bash
-git clone https://github.com/FlyerFukas/gozetimli-ogrenme.git
-cd gozetimli-ogrenme
+git clone https://github.com/FlyerFukas/supervised-learning.git
+cd supervised-learning
 pip install -e ".[test]"
 python ornekler/03-sizinti-karsilastirmasi.py   # measures three leakage scenarios
 pytest -q                                       # 562 passed
@@ -43,7 +43,7 @@ Function names are Turkish, and every docstring gives the English term: `duyarli
 
 I worked through the supervised learning notes of Atıl Samancıoğlu's machine learning course and recomputed every hand calculation. Five did not hold, and they are [listed with the corrected values](dokuman/KAYNAK-NOTLARI.md). The course material itself is not in this repo.
 
-Companion library: [gozetimsiz-ogrenme](https://github.com/FlyerFukas/gozetimsiz-ogrenme) for clustering, PCA and anomaly detection.
+Companion library: [unsupervised-learning](https://github.com/FlyerFukas/unsupervised-learning) for clustering, PCA and anomaly detection.
 
 ## Licence
 
