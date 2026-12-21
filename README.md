@@ -1,7 +1,7 @@
 # gozetimli-ogrenme
 
 <p align="center">
-  <img src=".github/kapak.png" alt="Bar chart: with data leakage a model reports 73% and 100% accuracy, done correctly 53% and 54%" width="100%">
+  <img src=".github/kapak.gif" alt="On random labels a leaky test reports 73 percent accuracy, a fair test 53 percent" width="100%">
 </p>
 
 <p align="center"><b>Is your model&#39;s score real? Metrics, cross-validation and data leakage experiments in plain NumPy.</b></p>
