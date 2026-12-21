@@ -1,5 +1,9 @@
 # gozetimli-ogrenme
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="Rastgele etiketlerde sızıntılı test yüzde 73, doğru test yüzde 53 başarı gösteriyor" width="100%">
+</p>
+
 **Makine öğrenmesi modelinin raporladığı başarı gerçek mi? Bunu ölçmek için yazdığım Türkçe Python kütüphanesi: metrikler, çapraz doğrulama ve veri sızıntısı deneyleri. Sonuçları scikit-learn ile karşılaştırılıyor, 562 testi var.** · [English](README.md)
 
 ![Sızıntılı ve doğru çapraz doğrulama karşılaştırması](docs/sizinti-sahte-basari.png)
